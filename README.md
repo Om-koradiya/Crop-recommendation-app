@@ -64,7 +64,3 @@ python training.py
 
 ### Feature Importance
 ![Feature Importance](plots/feature_importance.png)
-
-## License
-
-MIT
